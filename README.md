@@ -4,6 +4,11 @@ Firmware for a small autonomous robot built on an **ATmega324PA microcontroller 
 
 Built in a team of two.
 
+<p align="center">
+  <img src="exec/3536.svg" width="600" alt="SVG map produced by the robot: detected posts, their convex hull and its area"/>
+  <br/><sub>Actual output: the map the robot drew and sent over UART (posts found, convex hull in green, enclosed area).</sub>
+</p>
+
 ## Features
 
 - **Post detection**: reads the IR distance sensor through the on-chip ADC while rotating and moving in orthogonal and diagonal directions (state machine: `ORTHOGONAL → DIAGONAL → FOUND / LOST → WAIT`)
